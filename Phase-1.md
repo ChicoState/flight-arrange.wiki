@@ -15,7 +15,7 @@ For our competitive analysis, we looked at three credible competitors of Flight 
 * Flight Connections
 * ByAir
 
-Each of them then had five aspects - shown below - analyzed via researcher interaction.
+Each of these then had five aspects - shown below - analyzed via researcher interaction.
 * Strengths - What do they do well?
 * Weaknesses - What do they not do so well?
 * Quality - How good is their product overall?
@@ -23,7 +23,18 @@ Each of them then had five aspects - shown below - analyzed via researcher inter
 * Platform - What devices does their product support?
 The idea was to try and find gaps in these competitors that Flight Arrange Assistance may be able to fill. Such things could be good to have in mind as we work on our product.
 
-Heuristic Evaluation
+For the heuristic evaluation, Flight Connections was selected from the three aforementioned competitors as the product to be reviewed. Jakob Nielsen's 10 Usability Heuristics, all of which can be seen here, were intended to be what was used for said review.
+1. Visibility of System Status
+2. Match Between System and Real World
+3. User Control and Freedom
+4. Consistency and Standards
+5. Error Prevention
+6. Recognition Rather Than Recall
+7. Flexibility/Efficiency of Use
+8. Aesthetic/Minimalist Design
+9. Error Recognition/Diagnosis/Recovery
+10. Help/Documentation
+However, a couple did get rather misinterpreted for the actual review. #2 was misinterpreted as a match-up between what action was really being performed and the system state/presentation, rather than the simple matching-up of software aspects to common knowledge or things the user could otherwise be expected to know; while #6 was misinterpreted as system recognition/recall rather than that of the user, which also made its evaluation somewhat odd to do.
 
 Persona and Scenario Creation
 
