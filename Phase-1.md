@@ -6,8 +6,6 @@
 
 ## Methods
 
-!!! Describe research methods you used to discover new insights, which explains the purpose of each. Provide enough detail that someone would be able to faithfully reproduce your research. Only include research methods in here, not design documents/techniques/artifacts !!!
-
 Multiple avenues were taken in gathering knowledge to help this project along. These include a competitive analysis, a heuristic evaluation, and the creation of personas as well as scenarios.
 
 For our competitive analysis, we looked at three credible competitors of Flight Arrange Assistance that were found in an online search. They are listed as follows.
@@ -25,7 +23,7 @@ The idea was to try and find gaps in these competitors that Flight Arrange Assis
 
 For the heuristic evaluation, Flight Connections was selected from the three aforementioned competitors as the product to be reviewed. Jakob Nielsen's 10 Usability Heuristics, all originally presented by him [here](https://www.nngroup.com/articles/ten-usability-heuristics/), were intended to be the ones used for said review. However, a couple did get rather misinterpreted for the actual review: #2 was misinterpreted as a match-up between what action was really being performed and the system state/presentation, rather than the simple matching-up of software aspects to common knowledge or things the user could otherwise be expected to know; while #6 was misinterpreted as system recognition/recall rather than that of the user, which also made its evaluation somewhat odd to do. All in all, the purpose of this evaluation was similar to that of the competitive analysis, but the competitive analysis was less in-depth, and had more of a general focus.
 
-For our personas and scenarios, 4 of each were made and the former were mapped one-to-one against the latter. Each persona was given a stock photo found online to 
+Regarding our personas and scenarios, four of each were made, with the former mapping one-to-one against the latter. The details for the personas were made to include their names, stock photos found online to represent them, their personal backgrounds, their general (high-level) routines, and their overall values/goals/interests. They were each intended to represent one quite broad demographic of person that we thought could show interest in our product, and every scenario was essentially designed for their corresponding persona based on what that persona might want to do, as well as what could pose an obstacle to doing that. The needs of the personas in these scenarios would reflect features that we would want our program to include; indeed, in making personas and scenarios, the point was to try and ground our viewpoint of what our product might require in realism.
 
 ## Findings
 
