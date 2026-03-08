@@ -38,6 +38,8 @@ For the competitive analysis, we can summarize the three competitors we looked a
   * ...are at least partially free. (Only Google Flights is fully unpaid.)
   * ...support mobile devices. (ByAir seems to be the only one that doesn't have a web option.)
 
+The created personas and their scenarios are featured in the [Personas and Scenarios](/Personas-and-Scenarios) page of the wiki, and can be seen there.
+
 ## Conclusions
 
 !!! Discoveries derived from the methods and their findings. Interpret how the findings translate into new insights into UX design recommendations. Describe those recommendations and how they should shape future work. In this section, include the new design recommendations based on the latest user insights. !!!
