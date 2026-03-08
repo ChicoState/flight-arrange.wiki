@@ -29,6 +29,15 @@ Regarding our personas and scenarios, four of each were made, with the former ma
 
 !!! For each research method, detail each of the findings to clarify new discoveries of users' needs !!!
 
+For the competitive analysis, we can summarize the three competitors we looked at as follows below.
+* Google Flights - Being a product of Google, it benefits from the company's resource, but simultaneously is also just one of many products that Google has to provide their resources to. Its interface is perhaps not the best, too, and it doesn't seem to have any especial focus on planning more than one possibility for a given flight.
+* Flight Connections seems to have a solid interface and a good reputation going for it. It does also seems to lack a strong gearing toward saving >1 option per flight, though, and the free version does seem quite stripped-down.
+* ByAir is rich in features, including the ability to make up for cancellations and track cancellations as well as delays, but doesn't seem to have the greatest interface for all of them. 
+* All three...
+  * ...were considered "High" in quality.
+  * ...are at least partially free. (Only Google Flights is fully unpaid.)
+  * ...support mobile devices. (ByAir seems to be the only one that doesn't have a web option.)
+
 ## Conclusions
 
 !!! Discoveries derived from the methods and their findings. Interpret how the findings translate into new insights into UX design recommendations. Describe those recommendations and how they should shape future work. In this section, include the new design recommendations based on the latest user insights. !!!
