@@ -10,8 +10,6 @@
 
 Multiple avenues were taken in gathering knowledge to help this project along. These include a competitive analysis, a heuristic evaluation, and the creation of personas as well as scenarios.
 
-### _Competitive Analysis_
-
 For our competitive analysis, we looked at three credible competitors of Flight Arrange Assistance that were found in an online search. They are listed as follows.
 * Google Flights
 * Flight Connections
@@ -24,9 +22,9 @@ Each of them then had five aspects, shown below, analyzed via researcher interac
 * Platform - What devices does their product support?
 The idea was to try and find gaps in these competitors that Flight Arrange Assistance may be able to fill. Such things could be good to have in mind as we work on our product.
 
-### _Heuristic Evaluation_
+Heuristic Evaluation
 
-### _Persona and Scenario Creation_
+Persona and Scenario Creation
 
 ## Findings
 
