@@ -15,7 +15,7 @@ For our competitive analysis, we looked at three credible competitors of Flight 
 * Flight Connections
 * ByAir
 
-Each of them then had five aspects, shown below, analyzed via researcher interaction.
+Each of them then had five aspects - shown below - analyzed via researcher interaction.
 * Strengths - What do they do well?
 * Weaknesses - What do they not do so well?
 * Quality - How good is their product overall?
