@@ -9,7 +9,7 @@ Flight Arrange Assistance is a web application with the purpose of finding peopl
 
 # User-Centered Design Artifacts
 
-* [Personas and Scenarios](personas/)
+* [Personas and Scenarios](Personas and Scenarios/)
 * [Sketches and Diagrams](sketches/)
 * [Wireframes](#) - Coming Soon
 * [Prototype](#) - Coming Soon
