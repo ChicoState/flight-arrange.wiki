@@ -23,20 +23,9 @@ Each of these then had five aspects - shown below - analyzed via researcher inte
 * Platform - What devices does their product support?
 The idea was to try and find gaps in these competitors that Flight Arrange Assistance may be able to fill. Such things could be good to have in mind as we work on our product.
 
-For the heuristic evaluation, Flight Connections was selected from the three aforementioned competitors as the product to be reviewed. Jakob Nielsen's 10 Usability Heuristics, all of which can be seen here, were intended to be what was used for said review.
-1. Visibility of System Status
-2. Match Between System and Real World
-3. User Control and Freedom
-4. Consistency and Standards
-5. Error Prevention
-6. Recognition Rather Than Recall
-7. Flexibility/Efficiency of Use
-8. Aesthetic/Minimalist Design
-9. Error Recognition/Diagnosis/Recovery
-10. Help/Documentation
-However, a couple did get rather misinterpreted for the actual review. #2 was misinterpreted as a match-up between what action was really being performed and the system state/presentation, rather than the simple matching-up of software aspects to common knowledge or things the user could otherwise be expected to know; while #6 was misinterpreted as system recognition/recall rather than that of the user, which also made its evaluation somewhat odd to do.
+For the heuristic evaluation, Flight Connections was selected from the three aforementioned competitors as the product to be reviewed. Jakob Nielsen's 10 Usability Heuristics, all originally presented by him [here](https://www.nngroup.com/articles/ten-usability-heuristics/), were intended to be the ones used for said review. However, a couple did get rather misinterpreted for the actual review: #2 was misinterpreted as a match-up between what action was really being performed and the system state/presentation, rather than the simple matching-up of software aspects to common knowledge or things the user could otherwise be expected to know; while #6 was misinterpreted as system recognition/recall rather than that of the user, which also made its evaluation somewhat odd to do. All in all, the purpose of this evaluation was similar to that of the competitive analysis, but the competitive analysis was less in-depth, and had more of a general focus.
 
-Persona and Scenario Creation
+For our personas and scenarios, 4 of each were made and the former were mapped one-to-one against the latter. Each persona was given a stock photo found online to 
 
 ## Findings
 
