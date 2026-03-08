@@ -1,6 +1,6 @@
 # Flight Arrange Assistance
 
-Flight Arrange Assistance is a web application with the purpose of finding people backup options for all of their important flights, leaving them with peace of mind that they will be able to make their trips and/or itineraries.
+Flight Arrange Assistance is a web application with the purpose of letting people make multiple contingency plans for all of their important flights, leaving them with peace of mind that they will be able to complete their trips and/or itineraries.
 
 ## UX Team Members
 
