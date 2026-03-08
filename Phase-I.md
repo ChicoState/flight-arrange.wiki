@@ -27,8 +27,6 @@ Regarding our personas and scenarios, four of each were made, with the former ma
 
 ## Findings
 
-!!! For each research method, detail each of the findings to clarify new discoveries of users' needs !!!
-
 For the competitive analysis, we can summarize the three competitors we looked at as follows below.
 * Google Flights - Being a product of Google, it benefits from the company's resource, but simultaneously is also just one of many products that Google has to provide their resources to. Its interface is perhaps not the best, too, and it doesn't seem to have any especial focus on planning more than one possibility for a given flight.
 * Flight Connections seems to have a solid interface and a good reputation going for it. It does also seems to lack a strong gearing toward saving >1 option per flight, though, and the free version does seem quite stripped-down.
@@ -37,6 +35,8 @@ For the competitive analysis, we can summarize the three competitors we looked a
   * ...were considered "High" in quality.
   * ...are at least partially free. (Only Google Flights is fully unpaid.)
   * ...support mobile devices. (ByAir seems to be the only one that doesn't have a web option.)
+
+!!! Trevor: "Please put the Heuristic Evaluation findings here." !!!
 
 The created personas and their scenarios are featured in the [Personas and Scenarios](/Personas-and-Scenarios) page of the wiki, and can be seen there.
 
