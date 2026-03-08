@@ -14,6 +14,7 @@ For our competitive analysis, we looked at three credible competitors of Flight 
 * Google Flights
 * Flight Connections
 * ByAir
+
 Each of them then had five aspects, shown below, analyzed via researcher interaction.
 * Strengths - What do they do well?
 * Weaknesses - What do they not do so well?
