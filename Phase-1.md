@@ -8,6 +8,14 @@
 
 !!! Describe research methods you used to discover new insights, which explains the purpose of each. Provide enough detail that someone would be able to faithfully reproduce your research. Only include research methods in here, not design documents/techniques/artifacts !!!
 
+Several avenues were taken in gathering knowledge to help this project along. These include a competitive analysis, a heuristic evaluation, and the creation of personas as well as scenarios.
+
+### Competitive Analysis
+
+### Heuristic Evaluation
+
+### Persona and Scenario Creation
+
 ## Findings
 
 !!! For each research method, detail each of the findings to clarify new discoveries of users' needs !!!
