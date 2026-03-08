@@ -1,14 +1,11 @@
-!!! NOTE: Delete all parts of this file surrounded by three exclamation marks (including the exclamation marks themselves) and replace them with the appropriate content -- they are only instructions and shouldn't be in your report!!!
+# Flight Arrange Assistance
 
-# !!!Project Name!!!
-
-!!!Brief introduction to the project and the problem it is intended to solve!!!
+Flight Arrange Assistance is a web application with the purpose of finding people backup options for all of their important flights, leaving them with peace of mind that they will be able to make their trips and/or itineraries.
 
 ## UX Team Members
 
-* **[!!!Person A name!!!](!!!URL to Person A's published UX journal!!!)** - !!!List of Person A's primary contributions!!!
-* **[!!!Person B name!!!](!!!URL to Person B's published UX journal!!!)** - !!!List of Person B's primary contributions!!!
-* **[!!!Person C name!!!](!!!URL to Person C's published UX journal!!!)** - !!!List of Person C's primary contributions!!!
+* **[Trevor Shelton](https://github.com/ChicoState/ux-trevorleeshelton)** - Did Heuristic Evaluation, Lead Wiki Writing for Phase 1, Helped in Competitive Analysis As Well As Personas and Scenarios
+* **[Zachariah Foelster](!!!URL to Person B's published UX journal!!!)** - Provided Design, Helped in Competitive Analysis As Well As Personas and Scenarios
 
 # User-Centered Design Artifacts
 
