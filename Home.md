@@ -10,7 +10,7 @@ Flight Arrange Assistance is a web application with the purpose of finding peopl
 # User-Centered Design Artifacts
 
 * [Personas and Scenarios](Personas-and-Scenarios/)
-* [Sketches and Diagrams](sketches/)
+* [Sketches and Diagrams](Sketches-and-Diagrams/)
 * [Wireframes](#) - Coming Soon
 * [Prototype](#) - Coming Soon
 
@@ -18,22 +18,22 @@ Flight Arrange Assistance is a web application with the purpose of finding peopl
 
 **Executive Summary**
 
-!!!Put phase I Executive Summary here!!!
+In Progress!
 
-[Full phase I report](phaseI/)
+[Full Phase I Report](Phase-I/)
 
-# Phase II: Refining interaction and designing wireframes
+# Phase II: Refining Interaction and Designing Wireframes
 
 **Executive Summary**
 
-!!!Put phase II Executive Summary here!!!
+Coming Soon!
 
-[Full phase II report](phaseII/)
+[Full Phase II Report](Phase-II/)
 
 # Phase III: Prototypes and User Testing
 
 **Executive Summary**
 
-!!!Put phase II Executive Summary here!!!
+Coming Soon!
 
-[Full phase III report](phaseIII/)
+[Full Phase III Report](Phase-III/)
