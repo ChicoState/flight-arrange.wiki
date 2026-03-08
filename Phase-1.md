@@ -8,13 +8,25 @@
 
 !!! Describe research methods you used to discover new insights, which explains the purpose of each. Provide enough detail that someone would be able to faithfully reproduce your research. Only include research methods in here, not design documents/techniques/artifacts !!!
 
-Several avenues were taken in gathering knowledge to help this project along. These include a competitive analysis, a heuristic evaluation, and the creation of personas as well as scenarios.
+Multiple avenues were taken in gathering knowledge to help this project along. These include a competitive analysis, a heuristic evaluation, and the creation of personas as well as scenarios.
 
-### Competitive Analysis
+### _Competitive Analysis_
 
-### Heuristic Evaluation
+For our competitive analysis, we looked at three credible competitors of Flight Arrange Assistance that were found in an online search. They are listed as follows.
+* Google Flights
+* Flight Connections
+* ByAir
+Each of them then had five aspects, shown below, analyzed via researcher interaction.
+* Strengths - What do they do well?
+* Weaknesses - What do they not do so well?
+* Quality - How good is their product overall?
+* Cost - What does one need to pay in order to (fully) use the product?
+* Platform - What devices does their product support?
+The idea was to try and find gaps in these competitors that Flight Arrange Assistance may be able to fill. Such things could be good to have in mind as we work on our product.
 
-### Persona and Scenario Creation
+### _Heuristic Evaluation_
+
+### _Persona and Scenario Creation_
 
 ## Findings
 
