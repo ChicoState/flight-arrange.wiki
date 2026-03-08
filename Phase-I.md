@@ -2,7 +2,7 @@
 
 ## Introduction
 
-!!! Describe the general problem that the project is trying to solve and the focus of this interval of work !!!
+As mentioned before, the objective for Flight Arrange Assistance is to make an application that can plan a number of options for every flight the user wants to take. To better fulfill this, we would want to have some informed basis for the direction that development should take.
 
 ## Methods
 
