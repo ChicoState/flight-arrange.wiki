@@ -18,7 +18,10 @@ Flight Arrange Assistance is a web application with the purpose of letting peopl
 
 **Executive Summary**
 
-In Progress!
+*Created personas which reflect potential users, granting us insight on how to conceive possible consumers of our product.
+*Used a Heuristic Evaluation with Nielsen's 10 Usability Heuristics, analyzing a competitor for a better focus on what our product should do
+*Created sketches to better envision how our application would be interacted with, through this gaining a better idea of how the MVP should look
+*Created wireframes to represent specific uses for our application
 
 [Full Phase I Report](Phase-I/)
 
