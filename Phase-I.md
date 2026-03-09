@@ -36,14 +36,42 @@ For the competitive analysis, we can summarize the three competitors we looked a
   * ...are at least partially free. (Only Google Flights is fully unpaid.)
   * ...support mobile devices. (ByAir seems to be the only one that doesn't have a web option.)
 
-!!! Trevor: "Please put the Heuristic Evaluation findings here." !!!
+
+During our heuristic evaluation we looked at Google Flights and gave them the following ratings:
+
+
+
+* Visibility of System Status: 7/10
+
+* Match between system and the real world: 9/10
+
+* User control and freedom: 8/10
+
+* Consistency and standards: 6/10
+
+* Error prevention: 9/10
+
+* Recognition rather than recall: 8/10
+
+* Flexibility and efficiency of use: 7/10
+
+* Aesthetic and minimalist design: 3/10
+
+* Help users recognize, diagnose, and recover from errors: 9/10
+
+* Help and documentation: 9/10
+
+
+
+  Google Flights generally does well in most categories of our heuristic evaluation, they are especially adept at handling errors. From the get go it’s difficult to make an incorrect input, if the user puts in incomplete information they’re often discretely guided to complete it and when the input is completely invalid Google Flights clearly shows what the problem is. There is also a thorough, easily accessible ‘help’ page complete with a search bar to look up any specific issues that one may have. Where Google Flights falters is its layout, it is extremely cluttered which can be overwhelming and in some places input can cause unexpected results. Although Google Flights is appropriate for general flights the specific niche of preventing/circumventing cancelled flights was not explored by any of the competitors we found.
+
 
 The created personas and their scenarios are featured in the [Personas and Scenarios](/Personas-and-Scenarios) page of the wiki, and can be seen there.
 
 ## Conclusions
 
-!!! Discoveries derived from the methods and their findings. Interpret how the findings translate into new insights into UX design recommendations. Describe those recommendations and how they should shape future work. In this section, include the new design recommendations based on the latest user insights. !!!
+    Throughout our methods in the first phase we’ve found a few factors that could be implemented in the UX design. Through the personas we envisioned; beyond the average flyer who would simply desire a secure flight; we envisioned many users who would have a destination in which their arrival is time-sensitive. These would be events such as weddings or work meetings where a reliable flight is essential. We also envisioned people who would like peace of mind during situations that could impact their flights, such as bad weather.  Our heuristic evaluations highlighted that although our competitor dealt with errors well, the aesthetic and clarity of their applications could lead to some confusion on the users end.  We also found that the specific niche of a flight app focusing on cancelled flights has not been fully explored. Applying these findings to Flight Arrange, an uncluttered, clean interface with a focus on preventing/finding alternative routes for cancelled flights is recommended. At the same time, the design should take inspiration from how Google Flights' handles errors, with good guidance when inputs are incomplete/invalid so issues can be corrected without confusion.
 
 ## Caveats
 
-!!! Considerations and/or limitations to the methods you chose and the findings/conclusions drawn from them. In other words, give warnings if there are limitations to your research such as not being able to find enough users of a particular demographic, the methods not being able to expose certain information, assumptions you made, etc. !!!
+  The main limitation of our methods is the lack of any real user data, the data gotten from the personas and heuristic evaluations derive from our analytical view of competitors and the groups we imagine Flight Arrange could benefit, however this is limited by our own assumptions and perspectives rather than actual known user experience.  Another issue is the lack of experience we have in flight. We're familiar with how flying works, however it’s possible that a more expert perspective could envision unexpected populations that would benefit from our application or see faults in our competitors that are not obvious to the layman. 
