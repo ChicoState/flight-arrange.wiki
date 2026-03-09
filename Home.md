@@ -5,7 +5,7 @@ Flight Arrange Assistance is a web application with the purpose of letting peopl
 ## UX Team Members
 
 * **[Trevor Shelton](https://github.com/ChicoState/ux-trevorleeshelton)** - Did Heuristic Evaluation, Lead Wiki Writing for Phase 1, Helped in Competitive Analysis As Well As Personas and Scenarios
-* **[Zachariah Foelster](!!!URL to Person B's published UX journal!!!)** - Provided Design, Helped in Competitive Analysis As Well As Personas and Scenarios
+* **[Zachariah Foelster](https://chicostate.github.io/ux-zfoelster)** - Provided Design, Helped in Competitive Analysis As Well As Personas and Scenarios
 
 # User-Centered Design Artifacts
 
