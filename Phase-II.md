@@ -10,6 +10,12 @@ One of the avenues of research that the UX team underwent was a cognitive walkth
 
 ## Findings
 
+The cognitive walkthrough revealed the following potential issues with the team's initial work-in-progress design.
+* The interface did not strongly communicate that the user is supposed to enter their desired connections and *then* add flights for each of them separately, as opposed to simply adding vague connection choices as monoliths and possibly confirming those.
+* It also didn't make it clear that every flight chosen for a given connection is *mutually exclusive*, added as one possible plan for actually flying that connection.
+* Some information/guidance was left out on the connection flight selection page, including the time of day of departure/arrival.
+* Ways to remove connections, remove flights for a connection, or modify a save also weren't present or weren't indicated well.
+
 ## Conclusions
 
 ## Caveats
