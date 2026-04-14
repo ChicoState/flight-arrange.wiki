@@ -6,7 +6,7 @@ For Phase II, the UX team progressed the designs that were begun in Phase I and 
 
 ## Methods
 
-One of the avenues of research that the UX (User Experience) team underwent was a cognitive walkthrough. For this, exactly three people (non-users) from outside the team simulated the [Kaylee - Wedding](./Personas-and-Scenarios/#kaylee---wedding) user scenario with a work-in-progress version of the wireframe that was nevertheless finished enough to seemingly support the scenario's use case. Each tester was tasked with answering the two Spencer Questions, listed below, for every step of their interaction.
+One of the avenues of research that the UX (User Experience) team underwent was a cognitive walkthrough. For this, exactly three people (non-users) from outside the team simulated the [Kaylee - Wedding](Personas-and-Scenarios/#kaylee---wedding) user scenario with a work-in-progress version of the wireframe that was nevertheless finished enough to seemingly support the scenario's use case. Each tester was tasked with answering the two Spencer Questions, listed below, for every step of their interaction.
 * "Will users know what to do at this step?"
 * "If the user did the right thing, will the user know that they did the right thing and is making progress toward the goal?"
 
@@ -50,7 +50,7 @@ The cognitive walkthrough influenced the wireframe in the following ways.
 * The number for options found is now colored red whenever 0 flights are specified for a connection, with the color then changing to a less alerting one with flights added, as a way of telling a user adding a connection that they now need to actually complete it with particular flight options.
 * Cost ranges are now shown for each connection. The ranges are between all flights if none are currently selected, and between selected flights otherwise.
 
-The wireframes themselves (as of the time of making this page) along with an explanation of how the pages these wireframes outline would be connected together can both be seen [here](./Wireframes).
+The wireframes themselves (as of the time of making this page) along with an explanation of how the pages these wireframes outline would be connected together can both be seen [here](Wireframes/).
 
 ## Caveats
 
