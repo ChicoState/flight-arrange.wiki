@@ -36,6 +36,18 @@ Meanwhile, the UX team saw the following in the informal feedback.
 
 ## Conclusions
 
+The wireframes themselves, along with explanation of how the pages these wireframes outline would be connected, are shared below.
+
+<img width="720" height="512" alt="Main-1" src="https://github.com/user-attachments/assets/0c9b8b0e-c426-490b-9b34-3804a5788a1a" />
+
+<img width="720" height="512" alt="Main-2" src="https://github.com/user-attachments/assets/82ddeafe-8cf3-4930-9a7a-a40eaaee5852" />
+
+<img width="720" height="512" alt="Selector" src="https://github.com/user-attachments/assets/94557624-fe04-449f-98b0-552fde7fd31b" />
+
+<img width="720" height="512" alt="Saved" src="https://github.com/user-attachments/assets/3b26df1f-2dbf-401b-9907-ed9597a97556" />
+
+<img width="310" height="512" alt="Hamburger Menu" src="https://github.com/user-attachments/assets/894c295e-06a9-4c04-8050-c88ed4bcd573" />
+
 ## Caveats
 
 The methods described here previously did have multiple limitations. One between both of them is that the UX team responsible was/is a very small one consisting of just college students in the process of learning basic UX design. The external testers for cognitive walkthrough were of this same ilk, and their levels of adherence to their instructions varied. Neither the SE team nor the demo audience could be considered experienced professionals either, and the demo audience feedback also likely doesn't reflect what actual users would think 1:1. The consulted informal feedback notes were quite terse, too.
