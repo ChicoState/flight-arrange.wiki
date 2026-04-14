@@ -2,6 +2,8 @@
 
 ## Introduction
 
+For Phase II, the UX team progressed the designs that were begun in Phase I and gathered additional information relevant to said designs.
+
 ## Methods
 
 One of the avenues of research that the UX (User Experience) team underwent was a cognitive walkthrough. For this, exactly three people (non-users) from outside the team simulated the [Kaylee - Wedding](./Personas-and-Scenarios/#kaylee---wedding) user scenario with a work-in-progress version of the wireframe that was nevertheless finished enough to seemingly support the scenario's use case. Each tester was tasked with answering the two Spencer Questions, listed below, for every step of their interaction.
