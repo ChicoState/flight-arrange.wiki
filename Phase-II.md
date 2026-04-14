@@ -36,7 +36,7 @@ Meanwhile, the UX team saw the following in the informal feedback.
 
 ## Conclusions
 
-The wireframes (as of the time of making this page) along with an explanation of how the pages these wireframes outline would be connected together can both be seen [here](../Wireframes).
+The wireframes (as of the time of making this page) along with an explanation of how the pages these wireframes outline would be connected together can both be seen [here](../wiki/Wireframes).
 
 ## Caveats
 
