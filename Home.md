@@ -29,6 +29,16 @@ Flight Arrange Assistance is a web application with the purpose of letting peopl
 
 **Executive Summary**
 
+The UX (User Experience) team built out **wireframes** (i.e. detailed outlines) of their vision for the software's interface.
+
+The SE (Software Engineering) team conducted a demo of the early software, with them subsequently **questioning** the audience and then **recording responses**.
+
+The UX team **reviewed** the feedback from the audience that the SE team received, primarily finding new **ideas** for features.
+
+Personnel external to the UX team **tested** the wireframes at one point during their creation using a cognitive walkthrough in order to find issues a persona may have had with the interface during one their scenarios.
+
+The wireframes and some design considerations were **adjusted** to account for some of the issues brought up by the cognitive walkthrough.
+
 [Full Phase II Report](Phase-II/)
 
 # Phase III: Prototypes and User Testing
