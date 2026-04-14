@@ -36,7 +36,7 @@ Meanwhile, the UX team saw the following in the informal feedback.
 
 ## Conclusions
 
-The wireframes themselves, along with explanation of how the pages these wireframes outline would be connected, are shared below.
+The wireframes as of the making of this page, along with an explanation of how the pages these wireframes outline would be connected, are shared below.
 
 <img width="720" height="512" alt="Main-1" src="https://github.com/user-attachments/assets/0c9b8b0e-c426-490b-9b34-3804a5788a1a" />
 
@@ -47,6 +47,8 @@ The wireframes themselves, along with explanation of how the pages these wirefra
 <img width="720" height="512" alt="Saved" src="https://github.com/user-attachments/assets/3b26df1f-2dbf-401b-9907-ed9597a97556" />
 
 <img width="310" height="512" alt="Hamburger Menu" src="https://github.com/user-attachments/assets/894c295e-06a9-4c04-8050-c88ed4bcd573" />
+
+
 
 ## Caveats
 
