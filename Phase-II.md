@@ -9,8 +9,8 @@ One of the avenues of research that the UX (User Experience) team underwent was 
 * "If the user did the right thing, will the user know that they did the right thing and is making progress toward the goal?"
 
 The UX team also looked at notes from the SE (Software Engineering) team regarding informal feedback towards an early demo of the software that the SE team did around the end of Phase I. The feedback was solicited with the question topics below, and the demo's audience, which consisted of a grouping of several peers (i.e. other pre-Bachelor's degree SE students), provided it.
-* What does one want to know when "looking for flights"?
-* "What do people want different" from that which is available right now?
+1. What does one want to know when "looking for flights"?
+2. "What do people want different" from that which is available right now?
 
 ## Findings
 
@@ -19,6 +19,20 @@ The cognitive walkthrough revealed the following potential issues with the team'
 * It also did not make it clear that every flight chosen for a given connection is *mutually exclusive*, added as one possible plan for actually flying that connection.
 * Some information/guidance was left out on the connection flight selection page, including the time of day of departure/arrival.
 * Ways to remove connections, remove flights for a connection, or modify a save also were not present or were not indicated well.
+
+Meanwhile, the UX team saw the following in the informal feedback.
+* To Question 1:
+  * "Checked Bags"
+  * Plane Occupancy
+  * Flight's Success Rate (Possibly Per Airline)
+* To Question 2:
+  * Clean Interface
+  * Only Legitimate Entries
+  * Transparent Cost Breakdowns
+  * Allowance of Bring-Alongs ("Bags + Pets")
+  * "Comparing Flights at Different Times"
+  * "VPN to Get Around Geo-Dependent Pricings"
+  * Knowing When a Flight is Missed + Alternatives
 
 ## Conclusions
 
