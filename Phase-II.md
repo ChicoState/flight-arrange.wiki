@@ -36,7 +36,19 @@ Meanwhile, the UX team saw the following in the informal feedback.
 
 ## Conclusions
 
-The wireframes (as of the time of making this page) along with an explanation of how the pages these wireframes outline would be connected together can both be seen [here](./Wireframes).
+The results of the cognitive walkthrough did very much illuminate how unusual our interface really is in the realm of flight planning apps, and that a good amount of care would need to be put into communicating the designers' intentions. The informal feedback, on the other hand, was valuable in that it did provide some feature ideas for us that may not have been considered otherwise, such as that of the VPN as well as the one for being able to see which flights supported bringing pets.
+
+As the culmination of Phase II, the UX team worked on a set of wireframe panels that would represent the intended design plan for the software going forward.
+
+The cognitive walkthrough influenced the wireframe in the following ways.
+* Ways to delete connections and saves as well as remove flights from a connection were incorporated.
+* A line of instruction was added to the flight selection page to guide the user better.
+* Times were made sure to be accurately described in both connections and selectable flights.
+* Labels were made more clear in general.
+* The number for options found is now colored red whenever 0 flights are specified for a connection, with the color then changing to a less alerting one with flights added, as a way of telling a user adding a connection that they now need to actually complete it with particular flight options.
+* Cost ranges are now shown for each connection. The ranges are between all flights if none are currently selected, and between selected flights otherwise.
+
+The wireframes themselves (as of the time of making this page) along with an explanation of how the pages these wireframes outline would be connected together can both be seen [here](./Wireframes).
 
 ## Caveats
 
