@@ -4,9 +4,13 @@
 
 ## Methods
 
-One of the avenues of research that the UX team underwent was a cognitive walkthrough. For this, exactly three people (non-users) from outside the team simulated the [Kaylee - Wedding](../Personas-and-Scenarios/#kaylee---wedding) user scenario with a work-in-progress version of the wireframe that was nevertheless finished enough to seemingly support the scenario's use case. Each tester was tasked with answering the two Spencer Questions, listed below, for every step of their interaction.
+One of the avenues of research that the UX (User Experience) team underwent was a cognitive walkthrough. For this, exactly three people (non-users) from outside the team simulated the [Kaylee - Wedding](../Personas-and-Scenarios/#kaylee---wedding) user scenario with a work-in-progress version of the wireframe that was nevertheless finished enough to seemingly support the scenario's use case. Each tester was tasked with answering the two Spencer Questions, listed below, for every step of their interaction.
 * "Will users know what to do at this step?"
 * "If the user did the right thing, will the user know that they did the right thing and is making progress toward the goal?"
+
+The UX team also looked at notes from the SE (Software Engineering) team regarding informal feedback towards an early demo of the software that the SE team did around the end of Phase I. The feedback was solicited with the question topics below, and the demo's audience, which consisted of a grouping of several peers (i.e. other pre-Bachelor's degree SE students), provided it.
+* What does one want to know when "looking for flights"?
+* "What do people want different" from that which is available right now?
 
 ## Findings
 
