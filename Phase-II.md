@@ -38,3 +38,4 @@ Meanwhile, the UX team saw the following in the informal feedback.
 
 ## Caveats
 
+The methods described here previously did have multiple limitations. One between both of them is that the UX team responsible was/is a very small one consisting of just college students in the process of learning basic UX design. The external testers for cognitive walkthrough were of this same ilk, and their levels of adherence to their instructions varied. Neither the SE team nor the demo audience could be considered experienced professionals either, and the demo audience feedback also likely doesn't reflect what actual users would think 1:1. The consulted informal feedback notes were quite terse, too.
