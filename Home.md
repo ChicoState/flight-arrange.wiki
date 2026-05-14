@@ -12,7 +12,7 @@ Flight Arrange Assistance is a web application with the purpose of letting peopl
 * [Personas and Scenarios](Personas-and-Scenarios/)
 * [Sketches and Diagrams](Sketches-and-Diagrams/)
 * [Wireframes](Wireframes/)
-* [Prototype](#) - Coming Soon
+* [Prototype](https://www.figma.com/proto/MhBVfnn710cP5Dw7taJtBl/Prototype?node-id=1007-70&starting-point-node-id=1007%3A70&t=sk8cUkG2NoEonX5w-1)
 
 # Phase I: Analyzing Users, Competitors, and Initial Designs
 
