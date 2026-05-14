@@ -1,4 +1,4 @@
-# Phase III: User Test Planning, Protocol, Execution, and Discussion
+# Phase III: Usability Evaluation
 
 ## Introduction:
 
