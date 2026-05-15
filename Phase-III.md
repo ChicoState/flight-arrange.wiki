@@ -12,11 +12,11 @@ The user tests, to be clear, were the one method used in this phase. They had bo
 
 Below are some details on every question and task in this protocol.
 - Background Question
-  - "How would you describe your general demographic?"
-  - "What flight planning programs/services, if any, have you used before?"
-  - "What flight planning software, if any, have you preferred to use?"
-  - "How often have you gone on or otherwise planned flights?"
-  - "For what reasons, if applicable, have you gone on or otherwise planned flights?"
+  - "How would you describe your general demographic?" - This question did not expect any minimum amount of detail or sharing from the user, and was really just here to provide a very general context for the rest of the response. It did not end up influencing anything in this report's findings anyhow.
+  - "What flight planning programs/services, if any, have you used before?" - This was here since answers from users might expose relevant preconceptions towards flight software. Nothing from it ultimately made to report findings either, though. 
+  - "What flight planning software, if any, have you preferred to use?" - This was here for a similar reason to the question above it, just somewhat stronger. It, too, didn't reveal anything remarkable for findings here.
+  - "How often have you gone on or otherwise planned flights?" - This would let us know the levels of interaction users had with the flight scene, and it did actually make it to summary in the findings.
+  - "For what reasons, if applicable, have you gone on or otherwise planned flights?" - This could have elaborated on what the question above found; no trend, however, was seen in this particular question.
 - Tasks
   - "You are in California, and are planning to meet a friend in Washington. Arrange a one-flight trip between the states, selecting the flight that has the best price."
   - "You are worried about inclement weather on the way to your friend’s place. Arrange contingency plans for taking the trip."
@@ -31,7 +31,7 @@ Below are some details on every question and task in this protocol.
 
 ## Findings:
 
-Here is [the link](https://docs.google.com/spreadsheets/d/1CkkUQzL5Rzp_vYSyfzu_YMDZJHuZiCBgLn1HN5A2Jp8/edit?gid=0#gid=0) to all of the *de-identified* data that we obtained from our user tests.
+Here is [the link](https://docs.google.com/spreadsheets/d/1CkkUQzL5Rzp_vYSyfzu_YMDZJHuZiCBgLn1HN5A2Jp8/edit?gid=0#gid=0) to all of the *de-identified* data that obtained here from user tests.
 
 ## Conclusions:
 
