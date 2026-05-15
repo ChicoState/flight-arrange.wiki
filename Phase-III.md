@@ -62,4 +62,8 @@ Here is [the link](https://docs.google.com/spreadsheets/d/1CkkUQzL5Rzp_vYSyfzu_Y
 
 ## Conclusions:
 
+Neither interface performed perfectly. However, while user sentiment wasn't much worse overall for Flight Arrange Assistance (let alone really all that bad), the problems that the users actually encountered in it do need a remedy. One thing that could help is changing the home page into its own menu, with the selection to begin a plan going to the second page with no flights input. This would reflect the users' apparent mental models of inputting flights better, and allow the home screen to do other things without necessarily needing a hamburger menu. Changes to the flight setting menu could be made too, including putting the number of currently selected flights for a route onto it as well so that the user can know if they are are actually adding flights when they are selecting more after one, and possibly using color to show optimal and sub-optimal values on the table for each column. Lastly, changing the "Back" and "Edit" options to "Go to Plan" and "Select" respectively as well as showing what saved plan is currently selected (which would initially be the one that was just saved) would likely improve the process of loading. Flight Arrange Assistance could also indeed stand to gain things that the debriefing discussed, especially those filtering/searching abilities as well as the aforementioned columns and save linking.
+
+Things about Flight Arrange Assistance that likely should *not* be changed would include its general philosophy - particularly as it pertains to selecting multiple flights - as well the other aspects of saving plans.
+
 ## Caveats:
