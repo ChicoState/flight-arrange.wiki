@@ -59,6 +59,6 @@ The **weaknesses** of the Flight Arrange Assistance UI include it **not register
 
 Note that the **prototype** does not fully capture the UX team's pre-testing intentions for Flight Arrange Assistance's UI as of now.
 
-Other **limitations** may be relevant regarding these tests.
+**Other limitations** may be relevant regarding these tests.
 
 [Full Phase III Report](Phase-III/)
