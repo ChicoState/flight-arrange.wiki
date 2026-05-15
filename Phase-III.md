@@ -56,6 +56,8 @@ Flight Arrange Assistance
   - Difficulty (avg: 1, std: 0) - Users all said they had the lowest difficulty possible, despite some encountering issues.
   - Frustration (avg: 1.75, std: 0.9574) - Frustration was generally slightly lower.
 
+Things that the users liked more about Google Flights included a strong ability to search departures/destinations, strong filters for flights, strong direction to cheaper choices if desired, a column for the airline, strong selections for dates, generally manageable choice making, and the good feature set. Things that the users liked more about Flight Arrange Assistance included multi-flight selection, simplicity, the saving system, and cost ranges. Things that the users said Flight Arrange Assistance was missing (and needed) included filters, airlines, and auto-filling route ends (seen in Google Flights) as well as flight weather and the ability to link saved plans. Understanding of alternative flights in Flight Arrange Assistance was generally decent, that of saving was generally quite good, and confidence on being able to select a second flight in Flight Arrange Assistance was great around the board. 
+
 Here is [the link](https://docs.google.com/spreadsheets/d/1CkkUQzL5Rzp_vYSyfzu_YMDZJHuZiCBgLn1HN5A2Jp8/edit?gid=0#gid=0) to all of the *de-identified* data that obtained here from user tests.
 
 ## Conclusions:
