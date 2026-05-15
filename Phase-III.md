@@ -35,26 +35,26 @@ The groups of users that was tested turned out to be very low in terms of flight
 
 With Flight Arrange Assistance, most of the users, during Task 1, unfortunately tried to enter a second route thinking it would be the first, and most also chose the wrong flight. Most had problems with adding more flights to their route in Task 2 as well, surprisingly, with two erroneously switching out the new flight with the old. While saving seemed extremely easy for the users to the point that it was often done even before Task 3, the rest of that task seemed to be more of an issue for them.
 
-Summaries of *user-given* ratings from the tasks for each UI are shown below.
+Summaries of *user-given* ratings from the tasks for each UI are shown below. Almost all were low (i.e good) in absolute terms, but relative differences show patterns better.
 
 Google Flights
 - Task 1
-  - Difficulty (avg: 1.75, std: 0.5) -
-  - Frustration (avg: 1.25, std: 0.5) -
+  - Difficulty (avg: 1.75, std: 0.5) - Difficulty was on the lower side.
+  - Frustration (avg: 1.25, std: 0.5) - Frustration was lower in general.
 - Task 2
-  - Difficulty (avg: 2.25, std: ~1.2583) -
-  - Frustration (avg: 2, std: ~1.1547) -
+  - Difficulty (avg: 2.25, std: ~1.2583) - Difficulty tended to vary.
+  - Frustration (avg: 2, std: ~1.1547) - Frustration was generally middling.
 
 Flight Arrange Assistance
 - Task 1
-  - Difficulty (avg: 2, std: ~1.4142) -
-  - Frustration (avg: 2.75, std: ~1.7078) -
+  - Difficulty (avg: 2, std: ~1.4142) - Difficulty tended to vary quite a bit.
+  - Frustration (avg: 2.75, std: ~1.7078) - Frustration was generally higher.
 - Task 2
-  - Difficulty (avg: 3.5, std: ~4.3589) -
-  - Frustration (avg: 2, std: ~0.8165) -
+  - Difficulty (avg: 3.5, std: ~4.3589) - Difficulty's average and spread here was increased greatly by one user not being able to finish at all and giving 10, but looking at the numbers closely shows that difficulty here was otherwise rated very low.
+  - Frustration (avg: 2, std: ~0.8165) - Frustration was generally middling.
 - Task 3
-  - Difficulty (avg: 1, std: 0) -
-  - Frustration (avg: 1.75, std: 0.9574) -
+  - Difficulty (avg: 1, std: 0) - Users all said they had the lowest difficulty possible, despite some encountering issues.
+  - Frustration (avg: 1.75, std: 0.9574) - Frustration was generally slightly lower.
 
 Here is [the link](https://docs.google.com/spreadsheets/d/1CkkUQzL5Rzp_vYSyfzu_YMDZJHuZiCBgLn1HN5A2Jp8/edit?gid=0#gid=0) to all of the *de-identified* data that obtained here from user tests.
 
