@@ -45,6 +45,20 @@ The wireframes and some design considerations were **adjusted** to account for s
 
 **Executive Summary**
 
-Coming Soon!
+The UX team further progressed their UI for this project and then performed **tests with 4 users** of it in comparison to the UI of Google Flights.
+
+**User sentiment** for the Flight Arrange Assistance UI was slightly worse than the sentiment for the competitor, but still **good overall**.
+
+The **weaknesses** of the Flight Arrange Assistance UI include it **not registering** mentally to the user when the first flight is input, **more guidance** being needed on the route flight setting page, and there being a need to rework the **editing feature** for saved plans.
+
+**Remedies** to all these weaknesses are **feasible**, though, and are discussed in the report proper.
+
+**Users desire** several other features that could be built off what is currently present in the UX team's current prototype.
+
+**Strengths** include **project philosophy** and **initial saving**.
+
+Note that the **prototype** does not fully capture the UX team's pre-testing intentions for Flight Arrange Assistance's UI as of now.
+
+Other **limitations** may be relevant regarding these tests.
 
 [Full Phase III Report](Phase-III/)
