@@ -22,12 +22,12 @@ Below are some details on every question and task in this protocol.
   - "You are worried about inclement weather on the way to your friend’s place. Arrange contingency plans for taking the trip." - This tested how well the competitor's UI could address the notion of needing alternative flights already as well as how well the UI of Flight Arrange Assistance could do at that and perhaps improve upon conventional interfaces.
   - (Flight Arrange Assistance Only) "You want to keep your current plan around for future reference and adjustment. Store it, and then try and retrieve it." - This task was really just here to complete Flight Arrange Assistance's workflow and supplement the other tasks done for it. "Saving" does not really make sense for Google Flights.
 - Debriefing Questions
-  - "What did you prefer (if anything) about Google Flights?"
-  - "What did you prefer (if anything) about Flight Arrange Assistance?"
-  - "What are some features that you think are missing from Flight Arrange Assistance?"
-  - "Does the way that alternative flights work make sense in Flight Arrange Assistance?"
-  - "Does the way that saving works make sense in Flight Arrange Assistance?"
-  - "Are you confident that you could add a second flight onto your plan in Flight Arrange Assistance?"
+  - "What did you prefer (if anything) about Google Flights?" - What is Flight Arrange Assistance not doing as well at as its competitor(s)? What do people in the project need to work on?
+  - "What did you prefer (if anything) about Flight Arrange Assistance?" - What is Flight Arrange Assistance actually doing better at than its competitors right now? What should people in the project build on?
+  - "What are some features that you think are missing from Flight Arrange Assistance?" - These could directly inform both the SE and UX team's direction in development, so it's good to ask the question.
+  - "Does the way that alternative flights work make sense in Flight Arrange Assistance?" - How well does Flight Arrange Assistance execute on one of its own selling points? 
+  - "Does the way that saving works make sense in Flight Arrange Assistance?" - How functional is this additional feature from Flight Arrange Assistance; might it not even be wanted?
+  - "Are you confident that you could add a second flight onto your plan in Flight Arrange Assistance?" - Adding multiple routes after the first is not *directly* tested, but is close enough to adding the first that this question should suffice to address that. In drafts of the protocol it was addressed in the tasks, but this required more time per user test and a more complicated prototype, so that was dropped.
 
 ## Findings:
 
