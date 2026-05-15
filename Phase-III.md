@@ -18,9 +18,9 @@ Below are some details on every question and task in this protocol.
   - "How often have you gone on or otherwise planned flights?" - This would let us know the levels of interaction users had with the flight scene, and it did actually make it to summary in the findings.
   - "For what reasons, if applicable, have you gone on or otherwise planned flights?" - This could have elaborated on what the question above found; no trend, however, was seen in this particular question.
 - Tasks
-  - "You are in California, and are planning to meet a friend in Washington. Arrange a one-flight trip between the states, selecting the flight that has the best price."
-  - "You are worried about inclement weather on the way to your friend’s place. Arrange contingency plans for taking the trip."
-  - (Flight Arrange Assistance Only) "You want to keep your current plan around for future reference and adjustment. Store it, and then try and retrieve it."
+  - "You are in California, and are planning to meet a friend in Washington. Arrange a one-flight trip between the states, selecting the flight that has the best price." - This tested the user's basic ability to use each of the two user interfaces for flight planning at all.
+  - "You are worried about inclement weather on the way to your friend’s place. Arrange contingency plans for taking the trip." - This tested how well the competitor's UI could address the notion of needing alternative flights already as well as how well the UI of Flight Arrange Assistance could do at that and perhaps improve upon conventional interfaces.
+  - (Flight Arrange Assistance Only) "You want to keep your current plan around for future reference and adjustment. Store it, and then try and retrieve it." - This task was really just here to complete Flight Arrange Assistance's workflow and supplement the other tasks done for it. "Saving" does not really make sense for Google Flights.
 - Debriefing Questions
   - "What did you prefer (if anything) about Google Flights?"
   - "What did you prefer (if anything) about Flight Arrange Assistance?"
