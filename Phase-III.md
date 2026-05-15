@@ -35,6 +35,27 @@ The groups of users that was tested turned out to be very low in terms of flight
 
 With Flight Arrange Assistance, most of the users, during Task 1, unfortunately tried to enter a second route thinking it would be the first, and most also chose the wrong flight. Most had problems with adding more flights to their route in Task 2 as well, surprisingly, with two erroneously switching out the new flight with the old. While saving seemed extremely easy for the users to the point that it was often done even before Task 3, the rest of that task seemed to be more of an issue for them.
 
+Summaries of *user-given* ratings from the tasks for each UI are shown below.
+
+Google Flights
+- Task 1
+  - Difficulty (avg: 1.75, std: 0.5) -
+  - Frustration (avg: 1.25, std: 0.5) -
+- Task 2
+  - Difficulty (avg: 2.25, std: ~1.2583) -
+  - Frustration (avg: 2, std: ~1.1547) -
+
+Flight Arrange Assistance
+- Task 1
+  - Difficulty (avg: 2, std: ~1.4142) -
+  - Frustration (avg: 2.75, std: ~1.7078) -
+- Task 2
+  - Difficulty (avg: 3.5, std: ~4.3589) -
+  - Frustration (avg: 2, std: ~0.8165) -
+- Task 3
+  - Difficulty (avg: 1, std: 0) -
+  - Frustration (avg: 1.75, std: 0.9574) -
+
 Here is [the link](https://docs.google.com/spreadsheets/d/1CkkUQzL5Rzp_vYSyfzu_YMDZJHuZiCBgLn1HN5A2Jp8/edit?gid=0#gid=0) to all of the *de-identified* data that obtained here from user tests.
 
 ## Conclusions:
