@@ -12,14 +12,22 @@ The user tests, to be clear, were the one method used in this phase. They had bo
 
 Below are some details on every question and task in this protocol.
 - Background Question
-  - a
-  - b
+  - "How would you describe your general demographic?"
+  - "What flight planning programs/services, if any, have you used before?"
+  - "What flight planning software, if any, have you preferred to use?"
+  - "How often have you gone on or otherwise planned flights?"
+  - "For what reasons, if applicable, have you gone on or otherwise planned flights?"
 - Tasks
-  - a
-  - b
+  - "You are in California, and are planning to meet a friend in Washington. Arrange a one-flight trip between the states, selecting the flight that has the best price."
+  - "You are worried about inclement weather on the way to your friend’s place. Arrange contingency plans for taking the trip."
+  - (Flight Arrange Assistance Only) "You want to keep your current plan around for future reference and adjustment. Store it, and then try and retrieve it."
 - Debriefing Questions
-  - a
-  - b
+  - "What did you prefer (if anything) about Google Flights?"
+  - "What did you prefer (if anything) about Flight Arrange Assistance?"
+  - "What are some features that you think are missing from Flight Arrange Assistance?"
+  - "Does the way that alternative flights work make sense in Flight Arrange Assistance?"
+  - "Does the way that saving works make sense in Flight Arrange Assistance?"
+  - "Are you confident that you could add a second flight onto your plan in Flight Arrange Assistance?"
 
 ## Findings:
 
