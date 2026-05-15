@@ -31,6 +31,10 @@ Below are some details on every question and task in this protocol.
 
 ## Findings:
 
+The groups of users that was tested turned out to be very low in terms of flight frequency. As expected, however, users managed to get through Task 1 with Google Flights. Some missed the one-way/bidirectional/etc. option, though, and one initially missed the search option; the former may have been partially due to vague wording with "one-flight". (Some may have also not chosen the cheapest flight, but this wasn't clearly recorded, unfortunately.) Users were generally more variable on how they tried to do the second task with Google Flights, which makes sense given that that's not exactly outlined in its interface.
+
+With Flight Arrange Assistance, most of the users, during Task 1, unfortunately tried to enter a second route thinking it would be the first, and most also chose the wrong flight. Most had problems with adding more flights to their route in Task 2 as well, surprisingly, with two erroneously switching out the new flight with the old. While saving seemed extremely easy for the users to the point that it was often done even before Task 3, the rest of that task seemed to be more of an issue for them.
+
 Here is [the link](https://docs.google.com/spreadsheets/d/1CkkUQzL5Rzp_vYSyfzu_YMDZJHuZiCBgLn1HN5A2Jp8/edit?gid=0#gid=0) to all of the *de-identified* data that obtained here from user tests.
 
 ## Conclusions:
