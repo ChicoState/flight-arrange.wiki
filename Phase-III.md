@@ -23,6 +23,8 @@ Below are some details on every question and task in this protocol.
 
 ## Findings:
 
+Here is [the link](https://docs.google.com/spreadsheets/d/1CkkUQzL5Rzp_vYSyfzu_YMDZJHuZiCBgLn1HN5A2Jp8/edit?gid=0#gid=0) to all of the *de-identified* data that we obtained from our user tests.
+
 ## Conclusions:
 
 ## Caveats:
